@@ -23,7 +23,6 @@ body {
   background-size: cover;
   background-position: center;
   z-index: -1;
-  filter: grayscale();
 }
 
 .hero {
@@ -40,6 +39,52 @@ body {
 .hero h1 {
   font-family: "Sacramento", cursive;
   font-size: 6rem;
+}
+
+/* ========================================================
+   SIMPLY COUNTDOWN RESPONSIVE & FLEKSIBEL (FIXED)
+   ======================================================== */
+.simply-countdown {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  max-width: 400px !important;
+  padding: 0 10px !important;
+  box-sizing: border-box !important;
+  margin: 0 auto !important;
+}
+
+.simply-countdown > .simply-section {
+  flex: 1 1 0 !important;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  max-width: 75px !important;
+  min-width: 0 !important;
+  border-radius: 50% !important;
+  background: var(--pink) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 2px !important; /* Paksa padding tetap kecil di semua device */
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.simply-amount {
+  font-size: clamp(11px, 3.5vw, 18px) !important;
+  font-weight: bold !important;
+  line-height: 1 !important;
+  color: #fff !important;
+}
+
+.simply-word {
+  font-size: clamp(7px, 2vw, 10px) !important;
+  color: #fff !important;
+  margin-top: 2px !important;
 }
 
 .hero h4 {
@@ -71,11 +116,6 @@ body {
   height: 100vh;
 }
 
-/* 
-.mynavbar .navbar-brand, .mynavbar .offcanvas-title: 
-This selector targets elements with the class .navbar-brand or .offcanvas-title 
-that are children of an element with the class .mynavbar.
-*/
 .mynavbar .navbar-brand,
 .mynavbar .offcanvas-title {
   font-family: "Sacramento", cursive;
@@ -409,10 +449,6 @@ footer li {
     font-size: 75%;
   }
 
-  .simply-countdown > .simply-section {
-    padding: 70px;
-  }
-
   .home .heart {
     display: none;
   }
@@ -453,11 +489,6 @@ footer li {
     font-size: 65%;
   }
 
-  .simply-countdown > .simply-section {
-    padding: 60px;
-    margin: 5px;
-  }
-
   .mynavbar .nav-link {
     font-size: 2rem;
     text-align: center;
@@ -479,11 +510,6 @@ footer li {
     font-size: 60%;
   }
 
-  .simply-countdown > .simply-section {
-    padding: 45px;
-    margin: 3px;
-  }
-
   .timeline li .timeline-image {
     width: 80px;
     height: 80px;
@@ -500,5 +526,10 @@ footer li {
 
   .timeline li .timeline-panel::after {
     top: 31px;
+  }
+
+  .rsvp h2 {
+    white-space: normal !important;
+    font-size: 2.5rem !important;
   }
 }
